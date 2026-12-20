@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; media-src 'self' data: blob:; style-src 'self' 'unsafe-inline'" />
+  <title>Jarvis</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-state="sleeping">
+  <div class="veil"></div>
+
+  <main class="hud">
+    <canvas id="orb"></canvas>
+
+    <div class="lines">
+      <p class="line state" id="stateLabel"></p>
+      <p class="line you" id="youLine"></p>
+      <p class="line tool" id="toolLine"></p>
+      <p class="line jarvis" id="jarvisLine"></p>
+    </div>
+  </main>
+
+  <script src="renderer.js"></script>
+</body>
+</html>

@@ -1,0 +1,6 @@
+node_modules/
+.env
+undo-log.json
+jarvis.log
+*.wav
+config/apps.local.json

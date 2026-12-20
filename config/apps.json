@@ -1,0 +1,13 @@
+{
+  "_note": "Jarvis can only open what is listed here. Add apps (name: command) and project folders. Personal entries go in config/apps.local.json (git-ignored), which is merged on top.",
+  "apps": {
+    "vscode": "code",
+    "chrome": "chrome",
+    "brave": "brave",
+    "spotify": "spotify:",
+    "explorer": "explorer",
+    "notepad": "notepad",
+    "calculator": "calculator:"
+  },
+  "projects": {}
+}
